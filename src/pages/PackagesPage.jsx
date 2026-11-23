@@ -4,6 +4,7 @@ import { Phone, Users } from 'lucide-react'
 import ExperiencePlanner from '../components/ExperiencePlanner.jsx'
 import WaveDivider from '../components/WaveDivider.jsx'
 import CtaBanner from '../components/CtaBanner.jsx'
+import { getWhatsAppUrl } from '../utils/whatsapp.js'
 
 export default function PackagesPage() {
   return (
@@ -31,11 +32,20 @@ export default function PackagesPage() {
                 </p>
                 <div className="pt-2 flex flex-wrap gap-4">
                   <a
-                    href="tel:+9779761811558"
+                    href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to discuss and book a School / Group package (20+ guests).')}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="btn-3d btn-3d-mint px-7 py-3.5 text-xs font-bold tracking-wide flex items-center gap-2"
                   >
-                    <Phone className="w-4 h-4" />
-                    <span>CALL FOR GROUP DISCUSSION</span>
+                    <span>DISCUSS GROUP PACKAGE</span>
+                  </a>
+                  <a
+                    href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to book passes.')}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-3d btn-3d-white px-7 py-3.5 text-xs font-bold tracking-wide flex items-center gap-2 border border-slate-200"
+                  >
+                    <span>BOOK NOW</span>
                   </a>
                 </div>
               </div>

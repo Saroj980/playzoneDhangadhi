@@ -18,9 +18,11 @@ import {
   BookOpen,
   MapPin,
   Sparkles,
-  Zap
+  Zap,
+  MessageCircle
 } from 'lucide-react'
 import { useTheme } from '../context/ThemeContext.jsx'
+import { getWhatsAppUrl } from '../utils/whatsapp.js'
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false)
@@ -289,24 +291,28 @@ export default function Header() {
 
             </nav>
 
-            {/* ─── Right: Hotline + Theme Toggle + Khan Kids Deep Navy Button ─── */}
+            {/* ─── Right: Hotline + Theme Toggle + WhatsApp Booking Action Button ─── */}
             <div className="hidden sm:flex items-center gap-3">
               <a
-                href="tel:+9779761811558"
-                className="hidden xl:flex items-center gap-1.5 text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-[#FF5364] transition-colors"
+                href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to chat or book passes.')}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hidden xl:flex items-center gap-1.5 text-xs font-bold text-slate-600 dark:text-slate-300 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors"
               >
-                <Phone className="w-3.5 h-3.5 text-[#FF5364]" />
+                <MessageCircle className="w-3.5 h-3.5 text-emerald-600" />
                 <span>+977 9761811558</span>
               </a>
 
-              {/* Khan Kids Signature Deep Navy (#0A2A66) Action Button */}
-              <Link
-                to="/packages"
-                className="px-5 py-2.5 rounded-2xl bg-[#0A2A66] hover:bg-[#071F4D] text-white font-display font-bold text-xs tracking-wider shadow-[0_4px_0_#061738] hover:shadow-[0_2px_0_#061738] hover:translate-y-0.5 active:translate-y-1 transition-all flex items-center gap-1.5"
+              {/* Signature Booking Action Button (Links to WhatsApp) */}
+              <a
+                href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to book passes or inquire about party packages.')}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-5 py-2.5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-display font-bold text-xs tracking-wider shadow-[0_4px_0_#065f46] hover:shadow-[0_2px_0_#065f46] hover:translate-y-0.5 active:translate-y-1 transition-all flex items-center gap-1.5"
               >
-                <span>BOOK PASSES</span>
-                <ArrowRight className="w-3.5 h-3.5" />
-              </Link>
+                <MessageCircle className="w-3.5 h-3.5" />
+                <span>BOOK NOW</span>
+              </a>
             </div>
 
             {/* ─── Mobile View: Hamburger Button ─── */}
@@ -426,21 +432,26 @@ export default function Header() {
               </div>
 
               <div className="pt-3 border-t border-slate-100 flex flex-col gap-2.5">
-                <Link
-                  to="/packages"
+                <a
+                  href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to book passes or plan a visit.')}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="py-3.5 rounded-2xl bg-[#0A2A66] text-white text-xs font-bold tracking-wide flex items-center justify-center gap-2 shadow-md"
+                  className="py-3.5 rounded-2xl bg-emerald-600 text-white text-xs font-bold tracking-wide flex items-center justify-center gap-2 shadow-md"
                 >
-                  <span>BOOK PASSES NOW</span>
+                  <MessageCircle className="w-4 h-4" />
+                  <span>BOOK NOW</span>
                   <ArrowRight className="w-4 h-4" />
-                </Link>
+                </a>
 
                 <a
-                  href="tel:+9779761811558"
+                  href={getWhatsAppUrl('Hi Playzone Dhangadhi, I have a quick question.')}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="btn-3d btn-3d-white w-full py-3 text-xs font-bold tracking-wide flex items-center justify-center gap-2 border border-slate-200"
                 >
-                  <Phone className="w-4 h-4 text-[#FF5364]" />
-                  <span>Call +977 9761811558</span>
+                  <MessageCircle className="w-4 h-4 text-emerald-600" />
+                  <span>DISCUSS NOW (+977 9761811558)</span>
                 </a>
               </div>
             </motion.div>

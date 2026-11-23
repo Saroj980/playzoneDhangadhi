@@ -19,6 +19,7 @@ import {
   Layers
 } from 'lucide-react'
 import WaveDivider from './WaveDivider.jsx'
+import { getWhatsAppUrl } from '../utils/whatsapp.js'
 
 const venueAmenities = [
   {
@@ -231,11 +232,12 @@ export default function VisitUsSection({ waveFill = "text-[#EBF9FF] dark:text-[#
             {/* Quick Action Buttons */}
             <div className="pt-4 border-t border-slate-200 dark:border-slate-700 flex flex-wrap gap-3">
               <a
-                href="tel:+9779761811558"
-                className="btn-3d btn-3d-primary flex-1 py-3.5 text-xs font-bold tracking-wide flex items-center justify-center gap-2"
+                href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to plan a visit and book passes.')}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-3d btn-3d-mint flex-1 py-3.5 text-xs font-bold tracking-wide flex items-center justify-center gap-2 text-white"
               >
-                <Phone className="w-4 h-4" />
-                <span>Call Venue</span>
+                <span>BOOK NOW</span>
               </a>
               <a
                 href="https://maps.google.com/?q=Dhangadhi+Nepal"

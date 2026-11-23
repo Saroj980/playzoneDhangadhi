@@ -1,8 +1,9 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { Phone, Check, CheckCircle2, Sparkles, ArrowRight, Ticket, Calendar, PartyPopper } from 'lucide-react'
+import { Phone, Check, CheckCircle2, Sparkles, ArrowRight, Ticket, Calendar, PartyPopper, MessageCircle } from 'lucide-react'
 import WaveDivider from './WaveDivider.jsx'
+import { getWhatsAppUrl } from '../utils/whatsapp.js'
 
 export default function CtaBanner() {
   return (
@@ -77,11 +78,13 @@ export default function CtaBanner() {
               </Link>
 
               <a
-                href="tel:+9779761811558"
-                className="btn-3d btn-3d-white w-full sm:w-auto px-8 py-4 text-sm font-bold tracking-wide flex items-center justify-center gap-2 shadow-md border border-slate-200 text-slate-800"
+                href={getWhatsAppUrl('Hello Playzone Dhangadhi! I want to book a visit or passes for my family.')}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-3d btn-3d-mint w-full sm:w-auto px-8 py-4 text-sm font-bold tracking-wide flex items-center justify-center gap-2 shadow-md text-white"
               >
-                <Phone className="w-4 h-4 text-[#FF5364]" />
-                <span>CALL +977 9761811558</span>
+                <ArrowRight className="w-4 h-4" />
+                <span>BOOK NOW</span>
               </a>
 
               <Link

@@ -14,6 +14,7 @@ import {
   Utensils
 } from 'lucide-react'
 import WaveDivider from './WaveDivider.jsx'
+import { getWhatsAppUrl } from '../utils/whatsapp.js'
 
 const faqs = [
   {
@@ -154,11 +155,20 @@ export default function FaqSection({ waveFill = "text-white dark:text-[#0B0F19]"
           </p>
           <div className="mt-3 inline-flex items-center gap-4">
             <a
-              href="tel:+9779761811558"
+              href={getWhatsAppUrl('Hi Playzone Dhangadhi, I have a question about visiting and passes.')}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-3d btn-3d-mint px-6 py-3 text-xs font-bold tracking-wide flex items-center gap-2 text-white"
+            >
+              <span>DISCUSS NOW</span>
+            </a>
+            <a
+              href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to book a pass.')}
+              target="_blank"
+              rel="noopener noreferrer"
               className="btn-3d btn-3d-primary px-6 py-3 text-xs font-bold tracking-wide flex items-center gap-2"
             >
-              <Phone className="w-4 h-4" />
-              <span>Call +977 9761811558</span>
+              <span>BOOK NOW</span>
             </a>
           </div>
         </div>

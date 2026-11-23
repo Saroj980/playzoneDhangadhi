@@ -1,6 +1,7 @@
 import React from 'react'
 import { motion } from 'framer-motion'
 import { Utensils, CheckCircle2, ArrowRight, Sparkles, Star, Coffee, Pizza, Flame } from 'lucide-react'
+import { getWhatsAppUrl } from '../utils/whatsapp.js'
 
 const diningHighlights = [
   { icon: Pizza, iconBg: 'bg-rose-100 text-rose-600', title: 'Stone-Oven Pizzas & Burgers', desc: 'Freshly baked pizzas, crispy burgers & golden fries made to order.' },
@@ -94,17 +95,22 @@ export default function RestaurantPreview() {
 
             <div className="pt-2 flex flex-wrap gap-4">
               <a
-                href="#packages"
+                href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to discuss family combo passes.')}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="btn-3d btn-3d-gold px-8 py-3.5 text-xs sm:text-sm font-bold tracking-wide flex items-center gap-2 shadow-md"
               >
-                <span>SEE FAMILY COMBO PASSES</span>
+                <span>DISCUSS COMBO PASSES</span>
                 <ArrowRight className="w-4 h-4" />
               </a>
               <a
-                href="tel:+9779761811558"
+                href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to reserve a table at the restaurant.')}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="btn-3d btn-3d-white px-6 py-3.5 text-xs sm:text-sm font-bold tracking-wide flex items-center gap-2 border border-slate-200 dark:border-slate-700"
               >
-                <span>Call for Table Booking</span>
+                <ArrowRight className="w-4 h-4 text-amber-500" />
+                <span>BOOK TABLE NOW</span>
               </a>
             </div>
 

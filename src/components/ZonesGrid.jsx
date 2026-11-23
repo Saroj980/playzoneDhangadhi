@@ -1,6 +1,7 @@
 import React, { useState } from 'react'
 import { motion } from 'framer-motion'
 import { Flame, Gamepad2, Award, Sparkles, PartyPopper, HeartHandshake, ArrowUpRight, CheckCircle2, Ticket } from 'lucide-react'
+import { getWhatsAppUrl } from '../utils/whatsapp.js'
 
 const zoneCards = [
   {
@@ -182,19 +183,24 @@ export default function ZonesGrid() {
                   </ul>
 
                   {/* Card Action Button */}
-                  <div className="flex items-center justify-between pt-1">
-                    <span className="text-xs font-bold text-slate-600 group-hover:text-slate-900 transition-colors flex items-center gap-1">
-                      <span>Reserve Tickets</span>
-                      <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  <a
+                    href={getWhatsAppUrl(`Hi Playzone Dhangadhi, I would like to book tickets / discuss ${card.title}.`)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-between pt-1 group/btn"
+                  >
+                    <span className="text-xs font-bold text-slate-600 group-hover/btn:text-rose-600 transition-colors flex items-center gap-1">
+                      <span>BOOK NOW</span>
+                      <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" />
                     </span>
 
-                    <button 
-                      className="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 cursor-pointer transition-colors"
+                    <span 
+                      className="p-2.5 rounded-xl bg-slate-100 group-hover/btn:bg-emerald-500 group-hover/btn:text-white text-slate-700 transition-colors"
                       aria-label={`Book ${card.title}`}
                     >
-                      <Ticket className={`w-4 h-4 ${card.isPrimary ? 'text-rose-500' : 'text-sky-600'}`} />
-                    </button>
-                  </div>
+                      <Ticket className={`w-4 h-4 ${card.isPrimary ? 'text-rose-500 group-hover/btn:text-white' : 'text-sky-600 group-hover/btn:text-white'}`} />
+                    </span>
+                  </a>
                 </div>
 
               </motion.div>

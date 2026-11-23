@@ -1,6 +1,7 @@
 import React from 'react'
 import { motion } from 'framer-motion'
 import { PartyPopper, ArrowRight, CheckCircle2, Cake, Sparkles, Phone, Music, Crown, Utensils, Gamepad2 } from 'lucide-react'
+import { getWhatsAppUrl } from '../utils/whatsapp.js'
 
 const partyFeatures = [
   { icon: Sparkles, iconBg: 'bg-purple-100 text-purple-600', title: 'Themed Balloon Arches', desc: 'Custom character and color themes for boys & girls.' },
@@ -94,18 +95,22 @@ export default function PartyEventPreview() {
 
             <div className="pt-2 flex flex-wrap gap-4">
               <a
-                href="#packages"
+                href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to discuss and book the VIP birthday suite.')}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="btn-3d btn-3d-purple px-8 py-3.5 text-xs sm:text-sm font-bold tracking-wide flex items-center gap-2 shadow-md"
               >
                 <span>DISCUSS VIP BIRTHDAY SUITE</span>
                 <ArrowRight className="w-4 h-4" />
               </a>
               <a
-                href="tel:+9779761811558"
+                href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to reserve a date for a birthday party.')}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="btn-3d btn-3d-white px-6 py-3.5 text-xs sm:text-sm font-bold tracking-wide flex items-center gap-2 border border-slate-200 dark:border-slate-700"
               >
-                <Phone className="w-4 h-4 text-[#8B5CF6]" />
-                <span>Call to Reserve Date</span>
+                <ArrowRight className="w-4 h-4 text-[#8B5CF6]" />
+                <span>BOOK NOW</span>
               </a>
             </div>
 

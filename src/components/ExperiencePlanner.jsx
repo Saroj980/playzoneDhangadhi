@@ -18,9 +18,11 @@ import {
   Users,
   Compass,
   HeartHandshake,
-  Zap
+  Zap,
+  MessageCircle
 } from 'lucide-react'
 import WaveDivider from './WaveDivider.jsx'
+import { getWhatsAppUrl } from '../utils/whatsapp.js'
 
 const filterTabs = [
   { id: 'all', label: 'All Passes (5)' },
@@ -314,7 +316,9 @@ export default function ExperiencePlanner() {
                 {/* Bottom Action Button & Quick Trust Tags */}
                 <div className="pt-5 space-y-2.5">
                   <a
-                    href={`tel:${pkg.phoneCall}`}
+                    href={getWhatsAppUrl(`Hi Playzone Dhangadhi, I would like to discuss/book the ${pkg.name}.`)}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className={`btn-3d ${pkg.btnClass} w-full py-3.5 text-xs sm:text-sm font-bold tracking-wide flex items-center justify-center gap-2 shadow-md cursor-pointer`}
                   >
                     <span>{pkg.btnText}</span>
@@ -326,7 +330,7 @@ export default function ExperiencePlanner() {
                     <span>•</span>
                     <span>Free Parent Entry</span>
                     <span>•</span>
-                    <span>Customized Plans</span>
+                    <span>Instant Response</span>
                   </div>
                 </div>
 

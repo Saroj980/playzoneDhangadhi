@@ -17,6 +17,7 @@ import {
 } from 'lucide-react'
 import WaveDivider from '../components/WaveDivider.jsx'
 import CtaBanner from '../components/CtaBanner.jsx'
+import { getWhatsAppUrl } from '../utils/whatsapp.js'
 
 const menuCategories = [
   {
@@ -93,20 +94,24 @@ export default function RestaurantPage() {
 
               {/* 3D Action Buttons */}
               <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
-                <Link
-                  to="/packages"
+                <a
+                  href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to discuss and book the Family Feast Combo.')}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="btn-3d btn-3d-gold px-8 py-4 text-sm font-bold tracking-wide flex items-center gap-2 shadow-md"
                 >
                   <Utensils className="w-4 h-4" />
                   <span>DISCUSS FAMILY FEAST COMBO</span>
-                </Link>
+                </a>
 
                 <a
-                  href="tel:+9779761811558"
+                  href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to reserve a table at the restaurant.')}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="btn-3d btn-3d-white px-6 py-4 text-sm font-bold tracking-wide flex items-center gap-2 border border-slate-200"
                 >
-                  <Phone className="w-4 h-4 text-[#FF5364]" />
-                  <span>Reserve a Table</span>
+                  <ArrowRight className="w-4 h-4 text-[#FF5364]" />
+                  <span>BOOK NOW</span>
                 </a>
               </div>
 

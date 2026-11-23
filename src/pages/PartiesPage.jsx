@@ -16,10 +16,12 @@ import {
   Crown,
   Smile,
   Utensils,
-  Ticket
+  Ticket,
+  MessageCircle
 } from 'lucide-react'
 import WaveDivider from '../components/WaveDivider.jsx'
 import CtaBanner from '../components/CtaBanner.jsx'
+import { getWhatsAppUrl } from '../utils/whatsapp.js'
 
 const partyIncludes = [
   {
@@ -120,6 +122,8 @@ export default function PartiesPage() {
   const handleSubmit = (e) => {
     e.preventDefault()
     setSubmitted(true)
+    const msg = `Hello Playzone Dhangadhi! I want to book a Birthday Party:\n- Parent Name: ${formData.name}\n- Phone: ${formData.phone}\n- Date: ${formData.date}\n- Expected Guests: ${formData.guests}\n- Selected Package: ${formData.package}`
+    window.open(getWhatsAppUrl(msg), '_blank')
   }
 
   return (
@@ -152,15 +156,17 @@ export default function PartiesPage() {
                   className="btn-3d btn-3d-purple px-8 py-4 text-sm font-bold tracking-wide flex items-center gap-2 shadow-md"
                 >
                   <Calendar className="w-4 h-4" />
-                  <span>CHECK DATE & RESERVE</span>
+                  <span>CHECK DATE & BOOK NOW</span>
                 </a>
 
                 <a
-                  href="tel:+9779761811558"
+                  href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to discuss and book a VIP birthday party suite.')}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="btn-3d btn-3d-white px-6 py-4 text-sm font-bold tracking-wide flex items-center gap-2 border border-slate-200"
                 >
                   <Phone className="w-4 h-4 text-[#FF5364]" />
-                  <span>Call +977 9761811558</span>
+                  <span>DISCUSS NOW</span>
                 </a>
               </div>
 
@@ -331,11 +337,13 @@ export default function PartiesPage() {
 
                 <div className="pt-2">
                   <a
-                    href="tel:+9779761811558"
+                    href={getWhatsAppUrl(`Hi Playzone Dhangadhi, I would like to discuss and book the ${tier.name} package.`)}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className={`btn-3d ${tier.btnClass} w-full py-3.5 text-xs font-bold tracking-wide flex items-center justify-center gap-2`}
                   >
-                    <Phone className="w-4 h-4" />
                     <span>DISCUSS {tier.name.split(' ')[0].toUpperCase()}</span>
+                    <ArrowRight className="w-4 h-4" />
                   </a>
                 </div>
               </div>

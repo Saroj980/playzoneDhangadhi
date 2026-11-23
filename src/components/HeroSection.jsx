@@ -17,9 +17,11 @@ import {
   Compass,
   Award,
   Sparkles,
-  Ticket
+  Ticket,
+  MessageCircle
 } from 'lucide-react'
 import WaveDivider from './WaveDivider.jsx'
+import { getWhatsAppUrl } from '../utils/whatsapp.js'
 
 const mascotCharacters = [
   {
@@ -178,11 +180,13 @@ export default function HeroSection() {
               </Link>
 
               <a 
-                href="tel:+9779761811558"
-                className="btn-3d btn-3d-white px-6 py-4 text-sm font-bold tracking-wide flex items-center gap-2 border border-slate-200"
+                href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to book a visit or passes for my family.')}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-3d btn-3d-mint px-6 py-4 text-sm font-bold tracking-wide flex items-center gap-2 text-white shadow-md"
               >
-                <Phone className="w-4 h-4 text-[#FF5364]" />
-                <span>Call Us Now</span>
+                <ArrowRight className="w-4 h-4" />
+                <span>BOOK NOW</span>
               </a>
             </motion.div>
 
