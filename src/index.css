@@ -1,0 +1,468 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root, html {
+    /* Brand Colors & Khan Academy Kids Palette */
+    --color-primary: #FF5364;
+    --color-primary-hover: #E13D4E;
+    --color-primary-light: #FFF1F2;
+    --color-secondary: #38BDF8;
+    --color-gold: #FFB800;
+    --color-mint: #109D7B;
+    --color-navy: #0A2A66;
+    --color-lemon: #FFF9D7;
+    --color-sky: #EBF9FF;
+    --color-cloud: #E9F7FC;
+
+    /* Theme Surface & Text */
+    --canvas: #FFFFFF;
+    --card: #FFFFFF;
+    --card-surface: #FFFFFF;
+    --card-border: #E2E8F0;
+    --text-main: #231F20;
+    --text-muted: #4F4C4D;
+    --surface-muted: #F8FAFC;
+
+    /* Exact Khan Academy Kids Typography: Stylish Bubbly Fredoka Display + Clean Plus Jakarta Sans Body */
+    --font-display: 'Fredoka', 'Nunito', 'Plus Jakarta Sans', sans-serif;
+    --font-sans: 'Plus Jakarta Sans', 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+
+    scroll-behavior: smooth;
+    background-color: #FFFFFF;
+  }
+
+  html.dark {
+    --canvas: #0B0F19;
+    --card: #121929;
+    --card-surface: #121929;
+    --card-border: #1E293B;
+    --text-main: #F8FAFC;
+    --text-muted: #94A3B8;
+    --surface-muted: #1E293B;
+    background-color: #0B0F19;
+  }
+
+  body {
+    background-color: var(--canvas);
+    color: var(--text-main);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    min-height: 100vh;
+    transition: background-color 300ms ease, color 300ms ease;
+  }
+
+  /* Exact Khan Kids Typography Hierarchy: Stylish, rounded, balanced Fredoka display */
+  h1, h2, h3, h4, h5, h6, .font-display, .font-fredoka {
+    font-family: 'Fredoka', 'Nunito', 'Plus Jakarta Sans', sans-serif !important;
+    letter-spacing: -0.01em;
+    font-weight: 600;
+    color: var(--text-main);
+    line-height: 1.25;
+    transition: color 300ms ease;
+  }
+
+  h1 {
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    font-weight: 700;
+  }
+
+  h2 {
+    letter-spacing: -0.015em;
+    line-height: 1.2;
+    font-weight: 700;
+  }
+
+  h3 {
+    letter-spacing: -0.008em;
+    line-height: 1.25;
+    font-weight: 600;
+  }
+}
+
+@keyframes border-gradient-move {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes conic-rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes float-subtle {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(1deg);
+  }
+}
+
+@keyframes float-reverse {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(10px) rotate(-1deg);
+  }
+}
+
+@keyframes pulse-subtle {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.03);
+  }
+}
+
+@layer utilities {
+  /* Global Background Pattern & Texture Utilities */
+  .bg-grid-dots {
+    background-image: radial-gradient(rgba(148, 163, 184, 0.3) 1.2px, transparent 1.2px);
+    background-size: 24px 24px;
+  }
+
+  html.dark .bg-grid-dots {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.12) 1.2px, transparent 1.2px);
+  }
+
+  .bg-grid-dots-light {
+    background-image: radial-gradient(rgba(148, 163, 184, 0.25) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+
+  html.dark .bg-grid-dots-light {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  }
+
+  .section-divider-glow {
+    position: relative;
+  }
+
+  .section-divider-glow::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 10%;
+    right: 10%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent 0%, rgba(255, 83, 100, 0.35) 50%, transparent 100%);
+    pointer-events: none;
+    z-index: 20;
+  }
+
+  /* Glassmorphism & Header Utilities */
+  .glass-header {
+    background-color: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+    transition: background-color 350ms ease, border-color 350ms ease;
+  }
+
+  html.dark .glass-header {
+    background-color: rgba(11, 15, 25, 0.9);
+    border-bottom: 1px solid rgba(30, 41, 59, 0.8);
+  }
+
+  .shadow-glow-primary {
+    box-shadow: 0 10px 25px -4px rgba(255, 83, 100, 0.45), 0 0 18px -2px rgba(255, 83, 100, 0.35);
+  }
+
+  .shadow-soft-sm {
+    box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.06);
+  }
+
+  html.dark .shadow-soft-sm {
+    box-shadow: 0 4px 24px -2px rgba(0, 0, 0, 0.35);
+  }
+
+  .animate-float {
+    animation: float-subtle 4.5s ease-in-out infinite;
+  }
+
+  .animate-float-reverse {
+    animation: float-reverse 5s ease-in-out infinite;
+  }
+
+  .animate-pulse-subtle {
+    animation: pulse-subtle 3s ease-in-out infinite;
+  }
+
+  /* Animated Glowing Moving Border Beam Dual Theme Card */
+  .animated-border-card, .hover-glow-card {
+    position: relative;
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    transition: transform 350ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 350ms cubic-bezier(0.16, 1, 0.3, 1), border-color 350ms ease, background-color 350ms ease;
+    overflow: hidden;
+  }
+
+  html.dark .animated-border-card, html.dark .hover-glow-card {
+    background-color: #121929;
+    border: 1px solid #1E293B;
+  }
+
+  .animated-border-card::before, .hover-glow-card::before {
+    content: '';
+    position: absolute;
+    inset: -150%;
+    background: conic-gradient(
+      from 0deg,
+      transparent 0deg,
+      transparent 270deg,
+      #FF5364 310deg,
+      #38BDF8 335deg,
+      #FF5364 350deg,
+      transparent 360deg
+    );
+    opacity: 0;
+    transition: opacity 350ms ease;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .animated-border-card::after, .hover-glow-card::after {
+    content: '';
+    position: absolute;
+    inset: 1.5px;
+    background-color: #FFFFFF;
+    border-radius: inherit;
+    z-index: 1;
+    pointer-events: none;
+    transition: background-color 350ms ease;
+  }
+
+  html.dark .animated-border-card::after, html.dark .hover-glow-card::after {
+    background-color: #121929;
+  }
+
+  .animated-border-card > *, .hover-glow-card > * {
+    position: relative;
+    z-index: 2;
+  }
+
+  .animated-border-card:hover::before, .hover-glow-card:hover::before {
+    opacity: 1;
+    animation: conic-rotate 4s linear infinite;
+  }
+
+  .animated-border-card:hover, .hover-glow-card:hover {
+    border-color: rgba(255, 83, 100, 0.45);
+    box-shadow: 0 16px 36px -4px rgba(15, 23, 42, 0.08), 0 0 24px -2px rgba(255, 83, 100, 0.25);
+  }
+
+  html.dark .animated-border-card:hover, html.dark .hover-glow-card:hover {
+    border-color: rgba(255, 83, 100, 0.5);
+    box-shadow: 0 16px 36px -4px rgba(0, 0, 0, 0.5), 0 0 28px -2px rgba(255, 83, 100, 0.3);
+  }
+
+  .text-glow-primary {
+    text-shadow: 0 0 24px rgba(255, 83, 100, 0.4);
+  }
+
+  /* ═══ HUMAN-CRAFTED CONTAINER & BOX STYLING ═══ */
+  .human-box {
+    position: relative;
+    background-color: var(--card);
+    border: 1px solid var(--card-border);
+    border-radius: 1.5rem;
+    box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.05);
+    transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 300ms cubic-bezier(0.16, 1, 0.3, 1), border-color 300ms ease;
+  }
+
+  html.dark .human-box {
+    box-shadow: 0 8px 30px -4px rgba(0, 0, 0, 0.45);
+  }
+
+  .human-box:hover {
+    border-color: rgba(255, 83, 100, 0.4);
+    box-shadow: 0 16px 36px -6px rgba(15, 23, 42, 0.1), 0 0 20px -2px rgba(255, 83, 100, 0.15);
+  }
+
+  html.dark .human-box:hover {
+    box-shadow: 0 18px 40px -6px rgba(0, 0, 0, 0.7), 0 0 24px -2px rgba(255, 83, 100, 0.22);
+  }
+
+  /* Tactile Check Box Item */
+  .checkbox-pill {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    padding: 0.625rem 0.875rem;
+    border-radius: 0.875rem;
+    background-color: rgba(248, 250, 252, 0.8);
+    border: 1px solid #E2E8F0;
+    transition: all 250ms ease;
+  }
+
+  html.dark .checkbox-pill {
+    background-color: rgba(18, 25, 41, 0.7);
+    border-color: #1E293B;
+  }
+
+  .checkbox-pill:hover {
+    background-color: rgba(255, 83, 100, 0.05);
+    border-color: rgba(255, 83, 100, 0.35);
+    transform: translateX(3px);
+  }
+
+  html.dark .checkbox-pill:hover {
+    background-color: rgba(255, 83, 100, 0.1);
+  }
+
+  /* Micro-Highlight on top edge of containers */
+  .shine-top {
+    position: relative;
+  }
+
+  .shine-top::before {
+    content: '';
+    position: absolute;
+    inset-x: 1.5rem;
+    top: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.8), transparent);
+    pointer-events: none;
+    z-index: 10;
+  }
+
+  html.dark .shine-top::before {
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.15), transparent);
+  }
+
+  /* ═══ Khan Academy Kids Signature Tactile 3D Bubbly Buttons ═══ */
+  .btn-3d {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    border-radius: 9999px;
+    transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+    user-select: none;
+    cursor: pointer;
+  }
+
+  .btn-3d-primary {
+    background-color: #FF5364;
+    color: #FFFFFF;
+    box-shadow: 0 5px 0 #D82E40, 0 10px 20px -3px rgba(255, 83, 100, 0.4);
+  }
+  .btn-3d-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 0 #D82E40, 0 14px 24px -3px rgba(255, 83, 100, 0.5);
+  }
+  .btn-3d-primary:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 #D82E40, 0 4px 10px -2px rgba(255, 83, 100, 0.3);
+  }
+
+  .btn-3d-secondary {
+    background-color: #38BDF8;
+    color: #FFFFFF;
+    box-shadow: 0 5px 0 #0284C7, 0 10px 20px -3px rgba(56, 189, 248, 0.4);
+  }
+  .btn-3d-secondary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 0 #0284C7, 0 14px 24px -3px rgba(56, 189, 248, 0.5);
+  }
+  .btn-3d-secondary:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 #0284C7, 0 4px 10px -2px rgba(56, 189, 248, 0.3);
+  }
+
+  .btn-3d-gold {
+    background-color: #FFB800;
+    color: #1E293B;
+    box-shadow: 0 5px 0 #D97706, 0 10px 20px -3px rgba(255, 184, 0, 0.4);
+  }
+  .btn-3d-gold:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 0 #D97706, 0 14px 24px -3px rgba(255, 184, 0, 0.5);
+  }
+  .btn-3d-gold:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 #D97706, 0 4px 10px -2px rgba(255, 184, 0, 0.3);
+  }
+
+  .btn-3d-mint {
+    background-color: #10B981;
+    color: #FFFFFF;
+    box-shadow: 0 5px 0 #059669, 0 10px 20px -3px rgba(16, 185, 129, 0.4);
+  }
+  .btn-3d-mint:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 0 #059669, 0 14px 24px -3px rgba(16, 185, 129, 0.5);
+  }
+  .btn-3d-mint:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 #059669, 0 4px 10px -2px rgba(16, 185, 129, 0.3);
+  }
+
+  .btn-3d-purple {
+    background-color: #8B5CF6;
+    color: #FFFFFF;
+    box-shadow: 0 5px 0 #6D28D9, 0 10px 20px -3px rgba(139, 92, 246, 0.4);
+  }
+  .btn-3d-purple:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 0 #6D28D9, 0 14px 24px -3px rgba(139, 92, 246, 0.5);
+  }
+  .btn-3d-purple:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 #6D28D9, 0 4px 10px -2px rgba(139, 92, 246, 0.3);
+  }
+
+  .btn-3d-white {
+    background-color: #FFFFFF;
+    color: #0F172A;
+    box-shadow: 0 5px 0 #CBD5E1, 0 10px 20px -3px rgba(0, 0, 0, 0.08);
+  }
+  .btn-3d-white:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 0 #CBD5E1, 0 14px 24px -3px rgba(0, 0, 0, 0.12);
+  }
+  .btn-3d-white:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 #CBD5E1, 0 4px 10px -2px rgba(0, 0, 0, 0.06);
+  }
+
+  /* Bubbly card container */
+  .bubbly-card {
+    border-radius: 28px;
+    transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  .bubbly-card:hover {
+    transform: translateY(-6px);
+  }
+}
+
+/* Reduced Motion Accessibility Fallback */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
