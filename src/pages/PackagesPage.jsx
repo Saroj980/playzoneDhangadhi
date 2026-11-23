@@ -30,12 +30,12 @@ export default function PackagesPage() {
                 <p className="text-slate-600 dark:text-slate-300 text-sm sm:text-base font-sans leading-relaxed">
                   We host educational pre-school excursions, sports team celebrations, and family reunion groups (20+ to 150+ guests) with custom-tailored group packages, dedicated coordinators, and tailored meal boxes.
                 </p>
-                <div className="pt-2 flex flex-wrap gap-4">
+                <div className="pt-2 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3 sm:gap-4">
                   <a
                     href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to discuss and book a School / Group package (20+ guests).')}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="btn-3d btn-3d-mint px-7 py-3.5 text-xs font-bold tracking-wide flex items-center gap-2"
+                    className="btn-3d btn-3d-mint w-full sm:w-auto px-6 sm:px-7 py-3.5 text-xs font-bold tracking-wide flex items-center justify-center gap-2"
                   >
                     <span>DISCUSS GROUP PACKAGE</span>
                   </a>
@@ -43,7 +43,7 @@ export default function PackagesPage() {
                     href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to book passes.')}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="btn-3d btn-3d-white px-7 py-3.5 text-xs font-bold tracking-wide flex items-center gap-2 border border-slate-200"
+                    className="btn-3d btn-3d-white w-full sm:w-auto px-6 sm:px-7 py-3.5 text-xs font-bold tracking-wide flex items-center justify-center gap-2 border border-slate-200"
                   >
                     <span>BOOK NOW</span>
                   </a>

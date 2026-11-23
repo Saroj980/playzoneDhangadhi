@@ -93,12 +93,12 @@ export default function RestaurantPreview() {
               ))}
             </div>
 
-            <div className="pt-2 flex flex-wrap gap-4">
+            <div className="pt-2 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3 sm:gap-4">
               <a
                 href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to discuss family combo passes.')}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-3d btn-3d-gold px-8 py-3.5 text-xs sm:text-sm font-bold tracking-wide flex items-center gap-2 shadow-md"
+                className="btn-3d btn-3d-gold w-full sm:w-auto px-6 sm:px-8 py-3.5 text-xs sm:text-sm font-bold tracking-wide flex items-center justify-center gap-2 shadow-md"
               >
                 <span>DISCUSS COMBO PASSES</span>
                 <ArrowRight className="w-4 h-4" />
@@ -107,7 +107,7 @@ export default function RestaurantPreview() {
                 href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to reserve a table at the restaurant.')}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-3d btn-3d-white px-6 py-3.5 text-xs sm:text-sm font-bold tracking-wide flex items-center gap-2 border border-slate-200 dark:border-slate-700"
+                className="btn-3d btn-3d-white w-full sm:w-auto px-6 py-3.5 text-xs sm:text-sm font-bold tracking-wide flex items-center justify-center gap-2 border border-slate-200 dark:border-slate-700"
               >
                 <ArrowRight className="w-4 h-4 text-amber-500" />
                 <span>BOOK TABLE NOW</span>

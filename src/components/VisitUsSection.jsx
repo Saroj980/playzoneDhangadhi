@@ -230,12 +230,12 @@ export default function VisitUsSection({ waveFill = "text-[#EBF9FF] dark:text-[#
             </div>
 
             {/* Quick Action Buttons */}
-            <div className="pt-4 border-t border-slate-200 dark:border-slate-700 flex flex-wrap gap-3">
+            <div className="pt-4 border-t border-slate-200 dark:border-slate-700 flex flex-col sm:flex-row flex-wrap gap-3">
               <a
                 href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to plan a visit and book passes.')}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-3d btn-3d-mint flex-1 py-3.5 text-xs font-bold tracking-wide flex items-center justify-center gap-2 text-white"
+                className="btn-3d btn-3d-mint w-full sm:flex-1 py-3.5 text-xs font-bold tracking-wide flex items-center justify-center gap-2 text-white"
               >
                 <span>BOOK NOW</span>
               </a>
@@ -243,7 +243,7 @@ export default function VisitUsSection({ waveFill = "text-[#EBF9FF] dark:text-[#
                 href="https://maps.google.com/?q=Dhangadhi+Nepal"
                 target="_blank"
                 rel="noreferrer"
-                className="btn-3d btn-3d-secondary flex-1 py-3.5 text-xs font-bold tracking-wide flex items-center justify-center gap-2"
+                className="btn-3d btn-3d-secondary w-full sm:flex-1 py-3.5 text-xs font-bold tracking-wide flex items-center justify-center gap-2"
               >
                 <Navigation className="w-4 h-4" />
                 <span>Get Directions</span>

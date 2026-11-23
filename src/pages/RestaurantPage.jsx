@@ -93,12 +93,12 @@ export default function RestaurantPage() {
               </p>
 
               {/* 3D Action Buttons */}
-              <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+              <div className="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center justify-center lg:justify-start gap-3 sm:gap-4 pt-2">
                 <a
                   href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to discuss and book the Family Feast Combo.')}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="btn-3d btn-3d-gold px-8 py-4 text-sm font-bold tracking-wide flex items-center gap-2 shadow-md"
+                  className="btn-3d btn-3d-gold w-full sm:w-auto px-7 sm:px-8 py-3.5 sm:py-4 text-xs sm:text-sm font-bold tracking-wide flex items-center justify-center gap-2 shadow-md"
                 >
                   <Utensils className="w-4 h-4" />
                   <span>DISCUSS FAMILY FEAST COMBO</span>
@@ -108,7 +108,7 @@ export default function RestaurantPage() {
                   href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to reserve a table at the restaurant.')}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="btn-3d btn-3d-white px-6 py-4 text-sm font-bold tracking-wide flex items-center gap-2 border border-slate-200"
+                  className="btn-3d btn-3d-white w-full sm:w-auto px-6 py-3.5 sm:py-4 text-xs sm:text-sm font-bold tracking-wide flex items-center justify-center gap-2 border border-slate-200"
                 >
                   <ArrowRight className="w-4 h-4 text-[#FF5364]" />
                   <span>BOOK NOW</span>

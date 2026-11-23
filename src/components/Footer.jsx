@@ -6,6 +6,7 @@ import {
   Facebook, Instagram, Youtube,
   ArrowRight, Star, Heart
 } from 'lucide-react'
+import { getWhatsAppUrl } from '../utils/whatsapp.js'
 
 const zoneLinks = [
   { label: 'Soft Play Kingdom (Ages 1–8)', href: '/soft-play' },
@@ -186,15 +187,17 @@ export default function Footer() {
               </li>
             </ul>
 
-            {/* Khan Kids Tactile Action Button */}
+            {/* Action Button */}
             <div className="pt-2">
-              <Link
-                to="/packages"
+              <a
+                href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to book passes.')}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-[#FF5364] hover:bg-[#E84355] text-white font-display font-bold text-xs tracking-wider shadow-[0_4px_0_#C52839] hover:shadow-[0_2px_0_#C52839] hover:translate-y-0.5 active:translate-y-1 transition-all cursor-pointer"
               >
-                <span>BOOK PASSES ONLINE</span>
+                <span>BOOK NOW</span>
                 <ArrowRight className="w-3.5 h-3.5" />
-              </Link>
+              </a>
             </div>
           </div>
 
@@ -204,10 +207,10 @@ export default function Footer() {
       {/* ─── Bottom Clean Copyright Strip ─── */}
       <div className="border-t border-white/10 bg-[#061738] py-5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-300 font-sans">
-          <p className="flex items-center gap-1.5">
+          <p className="flex items-center gap-1.5 text-center sm:text-left">
             © 2026 Playzone Dhangadhi. All rights reserved. Made for family smiles.
           </p>
-          <div className="flex items-center gap-5 text-slate-300">
+          <div className="flex flex-wrap items-center justify-center sm:justify-end gap-x-4 gap-y-2 text-slate-300">
             <Link to="/soft-play" className="hover:text-white transition-colors">Soft Play</Link>
             <Link to="/arcade-vr" className="hover:text-white transition-colors">Arcade & VR</Link>
             <Link to="/restaurant" className="hover:text-white transition-colors">Restaurant</Link>

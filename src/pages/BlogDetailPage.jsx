@@ -19,6 +19,7 @@ import {
 import { blogArticles } from '../data/blogArticles.js'
 import WaveDivider from '../components/WaveDivider.jsx'
 import CtaBanner from '../components/CtaBanner.jsx'
+import { getWhatsAppUrl } from '../utils/whatsapp.js'
 
 export default function BlogDetailPage() {
   const { slug } = useParams()
@@ -271,24 +272,23 @@ export default function BlogDetailPage() {
             <p className="text-xs sm:text-sm !text-slate-100 text-slate-100 font-sans max-w-xl leading-relaxed">
               {article.callToAction.subtext}
             </p>
-            <div className="pt-2 flex flex-wrap gap-4">
+            <div className="pt-2 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3 sm:gap-4">
               <a
-                href={`tel:${article.callToAction.phone}`}
-                className="btn-3d btn-3d-mint px-7 py-3.5 text-xs font-bold tracking-wide flex items-center gap-2 shadow-lg"
-              >
-                <Phone className="w-4 h-4" />
-                <span>{article.callToAction.btnText}</span>
-              </a>
-              <a
-                href={`https://wa.me/9779761811558?text=${encodeURIComponent(
-                  `Namaste Playzone Dhangadhi! I read your guide "${article.title}" and would like to discuss visiting options and custom packages.`
-                )}`}
+                href={getWhatsAppUrl(`Hi Playzone Dhangadhi, I would like to book passes or discuss options after reading "${article.title}".`)}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-3d btn-3d-white px-6 py-3.5 text-xs font-bold tracking-wide flex items-center gap-2"
+                className="btn-3d btn-3d-primary w-full sm:w-auto px-7 py-3.5 text-xs font-bold tracking-wide flex items-center justify-center gap-2 shadow-lg"
               >
-                <MessageCircle className="w-4 h-4 text-[#25D366]" />
-                <span>CHAT ON WHATSAPP</span>
+                <span>BOOK NOW</span>
+              </a>
+              <a
+                href={getWhatsAppUrl(`Hi Playzone Dhangadhi, I would like to discuss: ${article.callToAction.btnText}.`)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-3d btn-3d-mint w-full sm:w-auto px-6 py-3.5 text-xs font-bold tracking-wide flex items-center justify-center gap-2 text-white shadow-md"
+              >
+                <MessageCircle className="w-4 h-4 text-white" />
+                <span>DISCUSS NOW</span>
               </a>
             </div>
           </div>

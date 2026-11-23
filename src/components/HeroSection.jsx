@@ -161,11 +161,11 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 15 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.3 }}
-              className="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2"
+              className="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center justify-center lg:justify-start gap-3 sm:gap-4 pt-2"
             >
               <Link 
                 to="/packages"
-                className="btn-3d btn-3d-primary px-8 py-4 text-sm sm:text-base font-bold tracking-wide flex items-center gap-2.5 shadow-xl group"
+                className="btn-3d btn-3d-primary w-full sm:w-auto px-6 sm:px-8 py-3.5 sm:py-4 text-sm sm:text-base font-bold tracking-wide flex items-center justify-center gap-2.5 shadow-xl group"
               >
                 <span>EXPLORE PACKAGES & PASSES</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -173,7 +173,7 @@ export default function HeroSection() {
 
               <Link 
                 to="/parties"
-                className="btn-3d btn-3d-gold px-7 py-4 text-sm sm:text-base font-bold tracking-wide flex items-center gap-2 shadow-md"
+                className="btn-3d btn-3d-gold w-full sm:w-auto px-6 sm:px-7 py-3.5 sm:py-4 text-sm sm:text-base font-bold tracking-wide flex items-center justify-center gap-2 shadow-md"
               >
                 <PartyPopper className="w-4 h-4 text-slate-800" />
                 <span>BOOK BIRTHDAY SUITE</span>
@@ -183,7 +183,7 @@ export default function HeroSection() {
                 href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to book a visit or passes for my family.')}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-3d btn-3d-mint px-6 py-4 text-sm font-bold tracking-wide flex items-center gap-2 text-white shadow-md"
+                className="btn-3d btn-3d-mint w-full sm:w-auto px-6 py-3.5 sm:py-4 text-sm font-bold tracking-wide flex items-center justify-center gap-2 text-white shadow-md"
               >
                 <ArrowRight className="w-4 h-4" />
                 <span>BOOK NOW</span>
@@ -300,9 +300,9 @@ export default function HeroSection() {
                     initial={{ scale: 0, opacity: 0 }}
                     animate={{ scale: 1, opacity: 1 }}
                     transition={{ type: 'spring', stiffness: 400, damping: 18, delay: 0.15 }}
-                    className="absolute bottom-4 left-4 max-w-[210px] bg-white/95 dark:bg-slate-900/95 text-slate-900 dark:text-white p-3 rounded-2xl shadow-lg border border-white/60 backdrop-blur-sm z-10"
+                    className="absolute bottom-3 sm:bottom-4 left-3 sm:left-4 max-w-[150px] sm:max-w-[210px] bg-white/95 dark:bg-slate-900/95 text-slate-900 dark:text-white p-2 sm:p-3 rounded-2xl shadow-lg border border-white/60 backdrop-blur-sm z-10"
                   >
-                    <p className="text-xs font-bold leading-tight">
+                    <p className="text-[11px] sm:text-xs font-bold leading-tight">
                       "{activeMascot.speech}"
                     </p>
                   </motion.div>
@@ -313,7 +313,7 @@ export default function HeroSection() {
                 <motion.div
                   animate={{ y: [0, -7, 0] }}
                   transition={{ duration: 3.8, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
-                  className="absolute -top-3.5 -right-3.5 z-30 px-3.5 py-1.5 rounded-full bg-amber-400 text-slate-900 font-display font-bold text-xs shadow-lg border-2 border-white"
+                  className="absolute -top-3 right-1 sm:-top-3.5 sm:-right-3.5 z-30 px-3 py-1 sm:px-3.5 sm:py-1.5 rounded-full bg-amber-400 text-slate-900 font-display font-bold text-[11px] sm:text-xs shadow-lg border-2 border-white"
                 >
                   {activeMascot.floatingBadge}
                 </motion.div>

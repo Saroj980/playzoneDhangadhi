@@ -93,12 +93,12 @@ export default function PartyEventPreview() {
               ))}
             </div>
 
-            <div className="pt-2 flex flex-wrap gap-4">
+            <div className="pt-2 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3 sm:gap-4">
               <a
                 href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to discuss and book the VIP birthday suite.')}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-3d btn-3d-purple px-8 py-3.5 text-xs sm:text-sm font-bold tracking-wide flex items-center gap-2 shadow-md"
+                className="btn-3d btn-3d-purple w-full sm:w-auto px-6 sm:px-8 py-3.5 text-xs sm:text-sm font-bold tracking-wide flex items-center justify-center gap-2 shadow-md"
               >
                 <span>DISCUSS VIP BIRTHDAY SUITE</span>
                 <ArrowRight className="w-4 h-4" />
@@ -107,7 +107,7 @@ export default function PartyEventPreview() {
                 href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to reserve a date for a birthday party.')}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-3d btn-3d-white px-6 py-3.5 text-xs sm:text-sm font-bold tracking-wide flex items-center gap-2 border border-slate-200 dark:border-slate-700"
+                className="btn-3d btn-3d-white w-full sm:w-auto px-6 py-3.5 text-xs sm:text-sm font-bold tracking-wide flex items-center justify-center gap-2 border border-slate-200 dark:border-slate-700"
               >
                 <ArrowRight className="w-4 h-4 text-[#8B5CF6]" />
                 <span>BOOK NOW</span>

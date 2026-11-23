@@ -1,17 +1,16 @@
 import React, { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { X, Send } from 'lucide-react'
+import { WHATSAPP_DISPLAY, getWhatsAppUrl } from '../utils/whatsapp.js'
 
 export default function FloatingWhatsApp() {
   const [showTooltip, setShowTooltip] = useState(false)
-  const phoneNumber = '9779761811558'
-  const defaultMessage = encodeURIComponent('Hello Playzone Dhangadhi! I would like to inquire about passes, birthday parties, and visiting.')
-  const whatsappUrl = `https://wa.me/${phoneNumber}?text=${defaultMessage}`
+  const whatsappUrl = getWhatsAppUrl('Hello Playzone Dhangadhi! I would like to inquire about passes, birthday parties, and visiting.')
 
   return (
     <aside 
       aria-label="Direct WhatsApp Support"
-      className="fixed bottom-6 right-6 z-50 flex flex-col items-end pointer-events-auto"
+      className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50 flex flex-col items-end pointer-events-auto"
     >
       {/* Interactive Floating Tooltip Pill */}
       <AnimatePresence>
@@ -35,7 +34,7 @@ export default function FloatingWhatsApp() {
                   e.stopPropagation()
                   setShowTooltip(false)
                 }}
-                className="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 transition-colors"
+                className="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 transition-colors cursor-pointer"
                 aria-label="Close tooltip"
               >
                 <X className="w-3.5 h-3.5" />
@@ -45,7 +44,7 @@ export default function FloatingWhatsApp() {
               Chat with our team directly for passes, party packages & group bookings!
             </p>
             <div className="mt-2 pt-2 border-t border-slate-100 dark:border-slate-700/60 flex items-center justify-between text-[10px] font-bold text-emerald-600 dark:text-emerald-400">
-              <span>+977 9761811558</span>
+              <span>{WHATSAPP_DISPLAY}</span>
               <span className="flex items-center gap-1">
                 <span>Start Chat</span>
                 <Send className="w-2.5 h-2.5" />
@@ -63,7 +62,7 @@ export default function FloatingWhatsApp() {
         href={whatsappUrl}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Direct WhatsApp Chat with Playzone Dhangadhi (+977 9761811558)"
+        aria-label={`Direct WhatsApp Chat with Playzone Dhangadhi (${WHATSAPP_DISPLAY})`}
         initial={{ scale: 0, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}
         transition={{ type: 'spring', stiffness: 350, damping: 20, delay: 0.5 }}

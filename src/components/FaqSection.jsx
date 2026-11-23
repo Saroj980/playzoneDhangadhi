@@ -153,12 +153,12 @@ export default function FaqSection({ waveFill = "text-white dark:text-[#0B0F19]"
           <p className="text-sm font-bold text-slate-500 dark:text-slate-400">
             Still have a question? Our friendly team is always here to help!
           </p>
-          <div className="mt-3 inline-flex items-center gap-4">
+          <div className="mt-3 inline-flex flex-wrap items-center justify-center gap-3 sm:gap-4">
             <a
               href={getWhatsAppUrl('Hi Playzone Dhangadhi, I have a question about visiting and passes.')}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-3d btn-3d-mint px-6 py-3 text-xs font-bold tracking-wide flex items-center gap-2 text-white"
+              className="btn-3d btn-3d-mint w-full sm:w-auto px-6 py-3 text-xs font-bold tracking-wide flex items-center justify-center gap-2 text-white"
             >
               <span>DISCUSS NOW</span>
             </a>
@@ -166,7 +166,7 @@ export default function FaqSection({ waveFill = "text-white dark:text-[#0B0F19]"
               href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to book a pass.')}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-3d btn-3d-primary px-6 py-3 text-xs font-bold tracking-wide flex items-center gap-2"
+              className="btn-3d btn-3d-primary w-full sm:w-auto px-6 py-3 text-xs font-bold tracking-wide flex items-center justify-center gap-2"
             >
               <span>BOOK NOW</span>
             </a>

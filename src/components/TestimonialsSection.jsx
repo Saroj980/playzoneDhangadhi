@@ -96,14 +96,14 @@ export default function TestimonialsSection() {
           <motion.div
             animate={{ y: [0, -7, 0], rotate: [-1, 2, -1] }}
             transition={{ repeat: Infinity, duration: 3.5, ease: 'easeInOut' }}
-            className="absolute -top-4 -right-2 sm:-right-4 z-20 pointer-events-none"
+            className="absolute -top-4 right-2 sm:-right-4 z-20 pointer-events-none"
           >
-            <span className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-2xl bg-[#FF5364] text-white border-2 border-white shadow-[0_4px_0_#b82e3d] text-xs font-display font-black rotate-[2.5deg]">
+            <span className="inline-flex items-center gap-1.5 px-3 sm:px-4 py-1.5 rounded-2xl bg-[#FF5364] text-white border-2 border-white shadow-[0_4px_0_#b82e3d] text-[10px] sm:text-xs font-display font-black rotate-[2.5deg]">
               💬 100% Verified Local Reviews
             </span>
           </motion.div>
 
-          <div className="rounded-[36px] bg-gradient-to-br from-rose-50 via-sky-50 to-amber-50 dark:from-slate-800 dark:via-slate-800/90 dark:to-slate-800 p-8 sm:p-12 border-4 border-white dark:border-slate-700 shadow-2xl relative overflow-hidden">
+          <div className="rounded-[36px] bg-gradient-to-br from-rose-50 via-sky-50 to-amber-50 dark:from-slate-800 dark:via-slate-800/90 dark:to-slate-800 p-6 sm:p-10 md:p-12 border-4 border-white dark:border-slate-700 shadow-2xl relative overflow-hidden">
             
             <Quote className="absolute top-6 right-8 w-24 h-24 text-slate-200 dark:text-slate-700/40 pointer-events-none" />
 

@@ -13,6 +13,7 @@ import {
   Compass
 } from 'lucide-react'
 import WaveDivider from './WaveDivider.jsx'
+import { getWhatsAppUrl } from '../utils/whatsapp.js'
 
 const campusHighlights = [
   {
@@ -256,10 +257,12 @@ export default function VenueOverviewShowcase({ waveFill = "text-white dark:text
 
                 <div className="flex items-center gap-3 shrink-0">
                   <a
-                    href="tel:+9779761811558"
-                    className="btn-3d btn-3d-primary px-5 py-2.5 text-xs font-bold"
+                    href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to book passes or inquire about the venue.')}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-3d btn-3d-mint px-5 py-2.5 text-xs font-bold text-white shadow-md"
                   >
-                    Call Venue Desk
+                    <span>BOOK NOW</span>
                   </a>
                 </div>
               </div>

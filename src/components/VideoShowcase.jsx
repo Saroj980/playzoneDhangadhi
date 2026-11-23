@@ -13,6 +13,7 @@ import {
   Maximize2
 } from 'lucide-react'
 import WaveDivider from './WaveDivider.jsx'
+import { getWhatsAppUrl } from '../utils/whatsapp.js'
 
 const tourViews = [
   {
@@ -178,21 +179,21 @@ export default function VideoShowcase() {
             </div>
 
             {/* Bottom Caption Bar */}
-            <div className="absolute bottom-5 left-5 right-5 flex items-end justify-between text-white">
+            <div className="absolute bottom-3 sm:bottom-5 left-3 sm:left-5 right-3 sm:right-5 flex flex-col sm:flex-row items-start sm:items-end justify-between gap-2 text-white">
               <div className="space-y-1 max-w-xl">
-                <span className="px-3 py-1 rounded-full bg-black/60 backdrop-blur-md text-xs font-bold uppercase tracking-wider text-amber-300 inline-block">
+                <span className="px-2.5 py-0.5 sm:px-3 sm:py-1 rounded-full bg-black/60 backdrop-blur-md text-[10px] sm:text-xs font-bold uppercase tracking-wider text-amber-300 inline-block">
                   View {activeViewIndex + 1} of {tourViews.length} • {activeView.category}
                 </span>
-                <h3 className="font-display font-bold text-lg sm:text-2xl drop-shadow-md leading-tight text-white">
+                <h3 className="font-display font-bold text-base sm:text-2xl drop-shadow-md leading-tight text-white line-clamp-1 sm:line-clamp-none">
                   {activeView.title}
                 </h3>
-                <p className="text-xs sm:text-sm text-slate-200 line-clamp-1 font-sans">
+                <p className="text-[11px] sm:text-sm text-slate-200 line-clamp-1 font-sans hidden sm:block">
                   {activeView.subtitle}
                 </p>
               </div>
 
               {/* Polished Tactile Fullscreen Button */}
-              <div className="shrink-0">
+              <div className="shrink-0 hidden sm:block">
                 <div className="inline-flex items-center gap-2 px-4 py-2 sm:px-5 sm:py-2.5 rounded-2xl bg-white/20 hover:bg-[#FF5364] backdrop-blur-md text-white text-xs sm:text-sm font-display font-black tracking-wide border border-white/30 shadow-lg group-hover:bg-[#FF5364] group-hover:border-transparent group-hover:shadow-[0_4px_0_#b82e3d] transition-all">
                   <Maximize2 className="w-4 h-4" />
                   <span>Fullscreen</span>
@@ -323,10 +324,12 @@ export default function VideoShowcase() {
 
                 <div className="flex items-center gap-3 shrink-0">
                   <a
-                    href="tel:+9779761811558"
-                    className="btn-3d btn-3d-primary px-5 py-2.5 text-xs font-bold"
+                    href={getWhatsAppUrl('Hi Playzone Dhangadhi, I would like to book passes or plan a visit.')}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-3d btn-3d-mint px-5 py-2.5 text-xs font-bold text-white shadow-md"
                   >
-                    Call Venue
+                    <span>BOOK NOW</span>
                   </a>
                   <a
                     href="/visit"

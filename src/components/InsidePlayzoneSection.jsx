@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Baby, Compass, Gamepad2, Utensils, PartyPopper, HeartHandshake, Check, CheckCircle2, ArrowRight, Sparkles, Star, Flame } from 'lucide-react'
 import WaveDivider from './WaveDivider.jsx'
+import { getWhatsAppUrl } from '../utils/whatsapp.js'
 
 const zones = [
   {
@@ -252,20 +253,23 @@ export default function InsidePlayzoneSection() {
                     ))}
                   </div>
 
-                  <div className="pt-4 flex flex-wrap gap-4">
+                  <div className="pt-4 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3 sm:gap-4">
                     <Link
                       to={current.pageUrl}
-                      className={`btn-3d ${current.btnClass} px-8 py-3.5 text-xs sm:text-sm font-bold tracking-wide flex items-center gap-2 shadow-md`}
+                      className={`btn-3d ${current.btnClass} w-full sm:w-auto px-6 sm:px-8 py-3.5 text-xs sm:text-sm font-bold tracking-wide flex items-center justify-center gap-2 shadow-md`}
                     >
                       <span>EXPLORE {current.name.toUpperCase()} PAGE</span>
                       <ArrowRight className="w-4 h-4" />
                     </Link>
-                    <Link
-                      to="/packages"
-                      className="btn-3d btn-3d-white px-6 py-3.5 text-xs sm:text-sm font-bold tracking-wide flex items-center gap-2 border border-slate-200"
+                    <a
+                      href={getWhatsAppUrl(`Hi Playzone Dhangadhi, I would like to book a pass for ${current.name}.`)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn-3d btn-3d-mint w-full sm:w-auto px-6 py-3.5 text-xs sm:text-sm font-bold tracking-wide flex items-center justify-center gap-2 text-white shadow-md"
                     >
-                      <span>VIEW PASSES</span>
-                    </Link>
+                      <span>BOOK NOW</span>
+                      <ArrowRight className="w-4 h-4" />
+                    </a>
                   </div>
                 </div>
 

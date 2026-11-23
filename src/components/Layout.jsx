@@ -5,7 +5,7 @@ import FloatingWhatsApp from './FloatingWhatsApp.jsx'
 
 export default function Layout({ children }) {
   return (
-    <div className="min-h-screen bg-white text-[#231F20] dark:bg-[#0B0F19] dark:text-white relative flex flex-col font-sans selection:bg-[#FF5364]/20 selection:text-[#FF5364]">
+    <div className="min-h-screen overflow-x-clip bg-white text-[#231F20] dark:bg-[#0B0F19] dark:text-white relative flex flex-col font-sans selection:bg-[#FF5364]/20 selection:text-[#FF5364]">
       {/* Sticky Header with pure white background */}
       <Header />
 
