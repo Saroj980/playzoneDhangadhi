@@ -81,15 +81,15 @@ export default function RestaurantPage() {
             <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
               <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-amber-50 dark:bg-amber-950/40 border-2 border-amber-200 dark:border-amber-900/60 text-amber-800 dark:text-amber-300 text-xs font-bold uppercase tracking-wider shadow-sm">
                 <Utensils className="w-4 h-4 text-amber-500" />
-                <span>FRESH MULTI-CUISINE FAMILY DINING & CAFE</span>
+                <span>MODERN CAFE, DINING & OUTDOOR GARDEN • ALL AGES</span>
               </div>
 
               <h1 className="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-[#0A2A66] tracking-tight leading-[1.15]">
-                Family Feast & <span className="text-[#FFB800]">Cafe!</span>
+                Modern Cafe & <span className="text-[#FFB800]">Garden Lounge!</span>
               </h1>
 
               <p className="text-slate-600 dark:text-slate-300 text-base sm:text-lg font-sans leading-relaxed max-w-2xl mx-auto lg:mx-0">
-                Recharge after hours of gaming with fresh stone-baked pizzas, crunchy burgers, authentic Nepalese momos, and barista-crafted beverages in our spacious, air-conditioned dining lounge.
+                Not just for families—our warm wood-lit Cafe and open-air Outdoor Garden are built for teenagers, adults, and families alike! Enjoy barista coffee, masala tea, stone-baked pizzas, burgers, momos, and chill evening vibes.
               </p>
 
               {/* 3D Action Buttons */}

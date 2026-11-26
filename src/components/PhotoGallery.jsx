@@ -76,16 +76,16 @@ const galleryItems = [
   },
   {
     id: 8,
-    title: 'Delicious Family Restaurant & Cafe',
-    subtitle: 'Stone-baked pizzas, burgers & cold mocktails',
-    category: 'Family Dining',
+    title: 'Modern Cafe & Outdoor Garden Lounge',
+    subtitle: 'Barista coffee, masala tea, snacks & cozy Good Food Good Mood vibes',
+    category: 'Cafe & Garden',
     icon: Utensils,
     image: '/images/family_dining.jpg',
   },
   {
     id: 9,
-    title: 'VIP Decorated Birthday Suite',
-    subtitle: 'Custom balloon arches, cake table & party lighting',
+    title: 'Modern Birthday & Celebration Hall',
+    subtitle: 'Balloon arches, neon backdrop, hanging greenery & group dining',
     category: 'Birthday Parties',
     icon: PartyPopper,
     image: '/images/birthday_party.jpg',
@@ -116,11 +116,11 @@ const galleryItems = [
   },
   {
     id: 13,
-    title: 'Trampoline Arena & Sticky Velcro Wall',
-    subtitle: '2,075 sq. ft. jump arena with velcro suit stick-up wall and foam pits',
+    title: '3D Playzone & Trampoline Arena Layout',
+    subtitle: 'Full view of Soft Play (left) and Teens & Adults Trampoline Park, Sweeper & Rodeo Bull (right)',
     category: 'Trampoline & Action',
     icon: Zap,
-    image: '/images/attractions/trampoline_arena.jpg',
+    image: '/images/venue/playzone_master_layout.jpg',
   },
   {
     id: 14,
@@ -186,8 +186,8 @@ const categories = [
   { id: 'Trampoline & Action', label: 'Trampoline & Action', icon: Zap },
   { id: 'Soft Play', label: 'Soft Play', icon: Baby },
   { id: 'Gaming Zone', label: 'Arcade & VR', icon: Gamepad2 },
-  { id: 'Family Dining', label: 'Dining & Cafe', icon: Utensils },
-  { id: 'Birthday Parties', label: 'Birthdays', icon: PartyPopper },
+  { id: 'Cafe & Garden', label: 'Cafe & Garden', icon: Utensils },
+  { id: 'Birthday Parties', label: 'Party Hall', icon: PartyPopper },
 ]
 
 export default function PhotoGallery() {

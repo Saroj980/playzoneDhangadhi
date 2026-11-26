@@ -17,6 +17,15 @@ import { getWhatsAppUrl } from '../utils/whatsapp.js'
 
 const tourViews = [
   {
+    id: 'playzone-layout',
+    title: 'Indoor Playzone & Trampoline Arena 3D Layout',
+    subtitle: 'Full view of our Soft Play zone for little kids, plus Trampoline Park, Sweeper, Rodeo Bull & Ninja Course for teens and adults',
+    category: 'Indoor Arena',
+    tag: 'All-Age Floorplan',
+    image: '/images/venue/playzone_master_layout.jpg',
+    badgeColor: 'bg-emerald-600 text-white'
+  },
+  {
     id: 'ai-overview',
     title: 'Modern Architectural Campus Overview',
     subtitle: 'Photorealistic architectural view of Playzone Dhangadhi with curved roofline & landscaped promenade',

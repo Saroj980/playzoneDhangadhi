@@ -82,7 +82,7 @@ export default function SoftPlayPage() {
             <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
               <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-sky-50 dark:bg-sky-950/40 border-2 border-sky-200 dark:border-sky-900/60 text-sky-700 dark:text-sky-300 text-xs font-bold uppercase tracking-wider shadow-sm">
                 <Baby className="w-4 h-4 text-sky-500" />
-                <span>SAFE FOR AGES 1 TO 8 • TODDLER APPROVED</span>
+                <span>DEDICATED FOR LITTLE KIDS (AGES 1–8) • TODDLER SAFE</span>
               </div>
 
               <h1 className="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-[#0A2A66] tracking-tight leading-[1.15]">

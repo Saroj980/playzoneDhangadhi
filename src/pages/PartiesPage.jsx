@@ -146,7 +146,7 @@ export default function PartiesPage() {
               </h1>
 
               <p className="text-slate-600 dark:text-slate-300 text-base sm:text-lg font-sans leading-relaxed max-w-2xl mx-auto lg:mx-0">
-                Give your child a magical celebration they will never forget! Private air-conditioned party suites, custom balloon arches, dedicated game hosts, fresh meals, and zero stress for parents.
+                Celebrate unforgettable kids’ birthdays, teen get-togethers, and adult milestone parties! Enjoy our modern decorated party hall with balloon arches, neon backdrops, fresh Cafe meals, and trampoline/VR play passes.
               </p>
 
               {/* 3D Action Buttons */}

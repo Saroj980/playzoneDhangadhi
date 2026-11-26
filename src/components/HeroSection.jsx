@@ -28,56 +28,56 @@ const mascotCharacters = [
     id: 'softplay',
     name: 'Leo the Jumper',
     zone: 'Soft Play Kingdom',
-    age: 'Ages 1 – 8',
+    age: 'Little Kids (1–8)',
     color: '#38BDF8',
     bubbleBg: 'bg-sky-500 text-white',
     badgeText: 'Ball Pits & Slides',
     png: '/images/png/softplay_hero.png',
     realPhoto: '/images/attractions/ar_wall_projector.jpg',
     speech: 'Jump, climb, and dive into giant ball pits!',
-    floatingBadge: '🏰 100% Padded Safety',
+    floatingBadge: '🏰 Kids Soft Play (1–8)',
     icon: Baby
   },
   {
     id: 'gaming',
     name: 'Dash the Gamer',
-    zone: 'Arcade & VR Arena',
-    age: 'Kids & Teens',
+    zone: 'Trampoline, VR & Arcade',
+    age: 'Teens & Adults',
     color: '#FF5364',
     bubbleBg: 'bg-[#FF5364] text-white',
-    badgeText: '50+ Consoles & VR',
+    badgeText: 'Trampoline, VR & Bull',
     png: '/images/png/gaming_hero.png',
-    realPhoto: '/images/attractions/egg_vr_simulator.jpg',
-    speech: 'Battle in VR and win awesome prizes!',
-    floatingBadge: '🎮 50+ Arcade & VR',
+    realPhoto: '/images/venue/playzone_master_layout.jpg',
+    speech: 'Bounce on trampolines, ride the bull & battle in VR!',
+    floatingBadge: '🦘 Teens & Adults Arena',
     icon: Gamepad2
   },
   {
     id: 'dining',
     name: 'Chef Bella',
-    zone: 'Family Restaurant',
-    age: 'Whole Family',
+    zone: 'Cafe & Garden Lounge',
+    age: 'All Ages',
     color: '#FFB800',
     bubbleBg: 'bg-amber-500 text-slate-900',
-    badgeText: 'Fresh Pizzas & Shakes',
+    badgeText: 'Coffee, Snacks & Garden',
     png: '/images/png/dining_hero.png',
     realPhoto: '/images/family_dining.jpg',
-    speech: 'Stone-baked pizzas, burgers & sweet treats!',
-    floatingBadge: '🍕 Stone-Oven Fresh',
+    speech: 'Fresh coffee, momos, pizzas & relaxing garden vibes!',
+    floatingBadge: '☕ Cafe & Garden',
     icon: Utensils
   },
   {
     id: 'party',
     name: 'Sparky the Host',
-    zone: 'VIP Party Hall',
-    age: 'All Celebrations',
+    zone: 'VIP Party & Event Hall',
+    age: 'All Ages',
     color: '#8B5CF6',
     bubbleBg: 'bg-purple-500 text-white',
     badgeText: 'Decor, DJ & Cake',
     png: '/images/png/party_hero.png',
     realPhoto: '/images/birthday_party.jpg',
-    speech: 'Unforgettable birthdays & milestone bashes!',
-    floatingBadge: '🎉 VIP Party Suites',
+    speech: 'Unforgettable birthdays & milestone bashes for all ages!',
+    floatingBadge: '🎉 All-Age Party Hall',
     icon: PartyPopper
   }
 ]
@@ -120,9 +120,9 @@ export default function HeroSection() {
               className="space-y-2"
             >
               <h1 className="font-display font-bold text-3xl sm:text-5xl lg:text-[56px] text-[#0A2A66] leading-[1.12] tracking-tight">
-                Where Kids <span className="text-[#FF5364] inline-block hover:scale-105 transition-transform">PLAY</span>,
+                Where All Ages <span className="text-[#FF5364] inline-block hover:scale-105 transition-transform">PLAY</span>,
                 <br />
-                Families <span className="text-[#FFB800] inline-block hover:scale-105 transition-transform">FEAST</span> &
+                Friends & Families <span className="text-[#FFB800] inline-block hover:scale-105 transition-transform">CHILL</span> &
                 <br />
                 Memories <span className="text-[#38BDF8] inline-block hover:scale-105 transition-transform">BEGIN!</span>
               </h1>
@@ -149,11 +149,11 @@ export default function HeroSection() {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="text-base sm:text-lg text-slate-600 dark:text-slate-300 font-sans max-w-2xl mx-auto lg:mx-0 leading-relaxed"
             >
-              Step into Dhangadhi’s ultimate indoor family wonderland! Enjoy 
-              <strong> 50+ arcade & VR games</strong>, a 100% padded 
-              <strong> junior soft play ball pit</strong>, freshly prepared 
-              <strong> stone-oven pizzas</strong>, and stress-free 
-              <strong> VIP birthday celebrations</strong>.
+              Not just for kids—welcome to Dhangadhi’s all-age entertainment hub for 
+              <strong> kids, teenagers & adults</strong>! Enjoy high-energy 
+              <strong> Trampoline & VR Games</strong> for teens & adults, a padded 
+              <strong> Soft Play</strong> zone for little ones, plus our cozy 
+              <strong> Cafe, Outdoor Garden</strong> & <strong>Party Hall</strong>.
             </motion.p>
 
             {/* Khan Kids / Duolingo Tactile 3D Buttons */}

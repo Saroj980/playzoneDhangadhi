@@ -18,6 +18,13 @@ import { getWhatsAppUrl } from '../utils/whatsapp.js'
 
 const faqs = [
   {
+    q: 'Is Playzone Dhangadhi only for little kids, or can teenagers and adults enjoy too?',
+    a: 'Playzone Dhangadhi is built for ALL age groups! While our padded Soft Play zone is dedicated strictly to little kids (Ages 1–8), our Trampoline Park, Mechanical Rodeo Bull, VR Simulators, Arcade Arena, Modern Cafe, and Outdoor Garden are designed for teenagers, young adults, and families.',
+    icon: Sparkles,
+    iconBg: 'bg-rose-100 dark:bg-rose-900/50 text-[#FF5364]',
+    category: 'All Ages'
+  },
+  {
     q: 'What are the daily opening hours of Playzone Dhangadhi?',
     a: 'We are open 7 days a week! Monday through Friday from 10:00 AM to 9:00 PM. On Saturdays, Sundays, and public holidays, we operate extended celebration hours from 9:00 AM to 10:30 PM.',
     icon: Clock,

@@ -11,9 +11,9 @@ const pillars = [
     icon: Baby,
     iconColor: 'text-sky-500',
     iconBg: 'bg-sky-50 dark:bg-sky-950/50',
-    title: 'Built for early learners',
+    title: 'Soft Play for Little Kids',
     subtitle: 'Ages 1 – 8 Toddler Soft Play',
-    description: 'Children build coordination, motor skills, and confidence through interactive soft foam climbing towers, crawl tunnels, and giant ball pits in a 100% padded safety zone.',
+    description: 'Younger children build coordination and confidence through interactive soft foam climbing towers, crawl tunnels, sensory sand pits, and giant ball pits in a 100% padded zone.',
     color: '#38BDF8',
     borderColor: 'border-sky-200',
     points: ['100% Certified safety foam padding', 'Toddler spiral slides & ball pits', 'Sanitized anti-slip grip socks']
@@ -24,12 +24,12 @@ const pillars = [
     icon: Gamepad2,
     iconColor: 'text-[#FF5364]',
     iconBg: 'bg-rose-50 dark:bg-rose-950/50',
-    title: 'Joyful and engaging',
-    subtitle: '50+ Arcades & VR',
-    description: 'From Egg VR 2-seater motion rides to competitive PS5 & Xbox console stations, teenagers and friends explore dozens of interactive games that make every visit thrilling.',
+    title: 'Trampoline & VR for Teens & Adults',
+    subtitle: 'Trampoline Park, 50+ Arcades & VR',
+    description: 'Built for big kids, teenagers, and adults! Bounce across trampoline courts, dodge the rotating sweeper, ride the mechanical bull, and dive into Egg VR motion simulators.',
     color: '#FF5364',
     borderColor: 'border-rose-200',
-    points: ['Egg VR motion simulators with headsets', 'Air hockey & arcade basketball shootouts', 'Instant electronic ticket prize counter']
+    points: ['Trampoline courts, foam pit & rodeo bull', 'Egg VR motion simulators & 360° games', 'Big Punch boxer & prize redemption']
   },
   {
     id: 3,
@@ -88,15 +88,15 @@ export default function ValuePropsSection() {
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-2xl bg-[#E0F2FE] text-[#0369A1] border-2 border-[#38BDF8]/40 font-display font-black text-xs sm:text-sm shadow-[0_3px_0_#38BDF8] rotate-[1deg]"
           >
             <HeartHandshake className="w-4 h-4 text-[#0284C7]" />
-            <span>WHOLE-CHILD JOY & GROWTH • 5 FOUNDATIONS</span>
+            <span>ALL-AGE ENTERTAINMENT • KIDS, TEENS & ADULTS</span>
           </motion.div>
 
           <h2 className="font-display font-black text-3xl sm:text-4xl lg:text-5xl text-[#0A2A66] dark:text-white leading-tight tracking-tight">
-            An Entertainment Park That <span className="text-[#FF5364]">Grows With Every Child</span>
+            An Entertainment Hub <span className="text-[#FF5364]">Built For Every Age</span>
           </h2>
 
           <p className="text-slate-700 dark:text-slate-300 text-base sm:text-lg font-sans leading-relaxed">
-            Playzone Dhangadhi combines active physical play, social celebration, competitive gaming, and wholesome family dining under one safe, climate-controlled roof.
+            From little ones in Soft Play to teenagers & adults in our Trampoline Park, VR Arena, Modern Cafe, and Outdoor Garden—Playzone Dhangadhi brings everyone together.
           </p>
         </div>
 

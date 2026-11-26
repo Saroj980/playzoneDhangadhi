@@ -69,15 +69,15 @@ export default function ArcadeVrPage() {
             <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
               <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-rose-50 dark:bg-rose-950/40 border-2 border-rose-200 dark:border-rose-900/60 text-[#FF5364] text-xs font-bold uppercase tracking-wider shadow-sm">
                 <Gamepad2 className="w-4 h-4" />
-                <span>50+ NEXT-GEN GAMES & VR SIMULATORS</span>
+                <span>BUILT FOR TEENS, ADULTS & GAMERS • 50+ VR & ARCADES</span>
               </div>
 
               <h1 className="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-[#0A2A66] tracking-tight leading-[1.15]">
-                Arcade & <span className="text-[#FF5364]">VR Arena!</span>
+                VR, Arcade & <span className="text-[#FF5364]">Action Arena!</span>
               </h1>
 
               <p className="text-slate-600 dark:text-slate-300 text-base sm:text-lg font-sans leading-relaxed max-w-2xl mx-auto lg:mx-0">
-                The ultimate gaming paradise in Dhangadhi! Dive into breathtaking virtual reality rollercoasters, competitive console tournaments, and instant ticket redemption counters.
+                The ultimate entertainment arena for teenagers, adults, and older kids in Dhangadhi! Dive into 360° VR motion simulators, trampoline & rodeo bull challenges, competitive arcades, and instant prize redemption.
               </p>
 
               {/* 3D Action Buttons */}
